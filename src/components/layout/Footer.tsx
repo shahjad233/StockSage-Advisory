@@ -15,9 +15,9 @@ export default function Footer() {
         </div>
         <div className="flex flex-col items-center justify-center gap-4 sm:flex-row mb-10">
           <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
-            <Link href="/contact">
+            <a href="tel:+919876543210">
               <PhoneCall className="mr-2 h-5 w-5" /> Talk to Advisor
-            </Link>
+            </a>
           </Button>
           <Button asChild variant="outline" size="lg" className="border-primary text-primary hover:bg-primary/10 hover:text-primary">
             <Link href="/contact#free-trial"> {/* Assuming a section for free trial on contact page */}
@@ -30,7 +30,7 @@ export default function Footer() {
         </div>
       </div>
       <a
-        href="https://wa.me/YOUR_WHATSAPP_NUMBER" // Replace with actual WhatsApp number
+        href="https://wa.me/919876543210" // Replace with actual WhatsApp number
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
