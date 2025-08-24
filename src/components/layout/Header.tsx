@@ -15,6 +15,7 @@ const navItems = [
   { href: '/track-sheet', label: 'Track Sheet' },
   { href: '/market-summary', label: 'Market Summary' },
   { href: '/contact', label: 'Contact Us' },
+  { href: '/kyc', label: 'KYC Verification' },
 ];
 
 export default function Header() {
