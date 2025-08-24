@@ -114,11 +114,11 @@ export default function HomePage() {
             <div>
               <Image
                 src="https://placehold.co/600x400.png"
-                alt="StockSage Advisory Logo"
+                alt="Financial charts and graphs showing growth"
                 width={600}
                 height={400}
                 className="rounded-lg shadow-xl"
-                data-ai-hint="company logo"
+                data-ai-hint="financial chart"
               />
             </div>
           </div>
