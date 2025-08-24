@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import SectionWrapper from '@/components/SectionWrapper';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { CheckCircle2, ShieldCheck, BarChartBig, Users, Eye, ArrowRight } from 'lucide-react';
+import { CheckCircle2, ShieldCheck, BarChartBig, Users, Eye, ArrowRight, DollarSign, Activity, PieChart } from 'lucide-react';
 import SectionTitle from '@/components/SectionTitle';
 
 const whyChooseUsItems = [
@@ -27,6 +27,24 @@ const whyChooseUsItems = [
     icon: <Eye className="h-8 w-8 text-accent" />,
     title: 'Transparent Performance',
     description: 'Clear and open track record of our services.',
+  },
+];
+
+const servicesPreview = [
+  {
+    icon: <DollarSign className="h-10 w-10 text-accent" />,
+    title: 'Equity Cash',
+    description: 'Profit from short-term price movements in cash segment stocks with our expert analysis.',
+  },
+  {
+    icon: <Activity className="h-10 w-10 text-accent" />,
+    title: 'Stock Futures',
+    description: 'Leverage market volatility and trade stock futures with our timely and accurate guidance.',
+  },
+  {
+    icon: <PieChart className="h-10 w-10 text-accent" />,
+    title: 'Index Options',
+    description: 'Capitalize on Nifty & Bank Nifty movements with our specialized index options strategies.',
   },
 ];
 
@@ -120,6 +138,33 @@ export default function HomePage() {
               />
             </div>
           </div>
+      </SectionWrapper>
+
+      {/* Our Services Section */}
+      <SectionWrapper>
+        <SectionTitle>Our Services</SectionTitle>
+        <div className="grid gap-8 md:grid-cols-3">
+          {servicesPreview.map((service, index) => (
+            <Card key={index} className="shadow-lg hover:shadow-xl transition-shadow duration-300">
+              <CardHeader>
+                <div className="flex items-center gap-4">
+                  {service.icon}
+                  <CardTitle className="font-headline text-xl text-primary">{service.title}</CardTitle>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground">{service.description}</p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+        <div className="text-center mt-12">
+          <Button asChild size="lg">
+            <Link href="/services">
+              Explore All Services <ArrowRight className="ml-2 h-5 w-5" />
+            </Link>
+          </Button>
+        </div>
       </SectionWrapper>
     </>
   );
