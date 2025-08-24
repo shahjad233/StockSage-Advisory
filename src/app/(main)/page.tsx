@@ -111,30 +111,14 @@ export default function HomePage() {
                 </Link>
               </Button>
             </div>
-            <div className="grid grid-cols-2 grid-rows-2 gap-4">
+            <div>
               <Image
                 src="https://placehold.co/600x400.png"
-                alt="Stock market analysis 1"
+                alt="Stock market analysis"
                 width={600}
                 height={400}
-                className="rounded-lg shadow-xl col-span-2 row-span-1"
+                className="rounded-lg shadow-xl"
                 data-ai-hint="stock market chart"
-              />
-              <Image
-                src="https://placehold.co/300x200.png"
-                alt="Stock market analysis 2"
-                width={300}
-                height={200}
-                className="rounded-lg shadow-xl"
-                data-ai-hint="financial planning"
-              />
-               <Image
-                src="https://placehold.co/300x200.png"
-                alt="Stock market analysis 3"
-                width={300}
-                height={200}
-                className="rounded-lg shadow-xl"
-                data-ai-hint="investment growth"
               />
             </div>
           </div>
