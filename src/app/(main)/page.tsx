@@ -114,11 +114,11 @@ export default function HomePage() {
             <div>
               <Image
                 src="https://placehold.co/600x400.png"
-                alt="Stock market analysis"
+                alt="StockSage Advisory Logo"
                 width={600}
                 height={400}
                 className="rounded-lg shadow-xl"
-                data-ai-hint="stock market chart"
+                data-ai-hint="company logo"
               />
             </div>
           </div>
