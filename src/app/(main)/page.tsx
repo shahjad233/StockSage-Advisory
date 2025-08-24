@@ -113,7 +113,7 @@ export default function HomePage() {
             </div>
             <div>
               <Image
-                src="https://placehold.co/600x400.png"
+                src="https://source.unsplash.com/600x400/?stock,chart,finance"
                 alt="Financial charts and graphs showing growth"
                 width={600}
                 height={400}
