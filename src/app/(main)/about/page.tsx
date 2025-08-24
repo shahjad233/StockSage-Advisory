@@ -96,9 +96,9 @@ export default function AboutPage() {
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
             {[
-              { name: "Ananya Sharma", role: "Chief Market Strategist", image: "https://placehold.co/300x300.png", hint:"woman portrait" },
-              { name: "Rohan Verma", role: "Head of Equity Research", image: "https://placehold.co/300x300.png", hint:"man portrait" },
-              { name: "Priya Singh", role: "Senior Derivatives Analyst", image: "https://placehold.co/300x300.png", hint:"woman professional" },
+              { name: "Ananya Sharma", role: "Chief Market Strategist", image: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=300&h=300&crop=faces&fit=crop", hint:"woman portrait" },
+              { name: "Rohan Verma", role: "Head of Equity Research", image: "https://images.unsplash.com/photo-1603415526960-f8f0a8a0c66b?w=300&h=300&crop=faces&fit=crop", hint:"man portrait" },
+              { name: "Priya Singh", role: "Senior Derivatives Analyst", image: "https://images.unsplash.com/photo-1544723795-3fb6469f5b39?w=300&h=300&crop=faces&fit=crop", hint:"woman professional" },
             ].map((expert) => (
               <Card key={expert.name} className="overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
                 <Image src={expert.image} alt={expert.name} width={300} height={300} className="w-full h-auto object-cover" data-ai-hint={expert.hint} />
