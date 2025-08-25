@@ -249,12 +249,12 @@ export default function ServicesPage() {
             </div>
             <div className="flex justify-center">
                 <Image
-                    src="https://placehold.co/500x500.png"
-                    alt="Customized financial services"
+                    src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&h=500&q=80"
+                    alt="A modern business advisory meeting with a financial analyst"
                     width={500}
                     height={500}
                     className="rounded-full shadow-xl object-cover"
-                    data-ai-hint="financial consultation handshake"
+                    data-ai-hint="business meeting"
                 />
             </div>
         </div>
