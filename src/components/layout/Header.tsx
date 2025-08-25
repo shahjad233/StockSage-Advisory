@@ -3,7 +3,7 @@
 
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger, SheetDescription } from '@/components/ui/sheet';
 import { Menu, TrendingUp } from 'lucide-react';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
@@ -53,6 +53,12 @@ export default function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right">
+                <SheetHeader className="text-left">
+                    <SheetTitle className="font-headline text-2xl text-primary">Menu</SheetTitle>
+                    <SheetDescription>
+                        Navigate through our site to find what you need.
+                    </SheetDescription>
+                </SheetHeader>
               <nav className="mt-8 flex flex-col space-y-4">
                 {navItems.map((item) => (
                   <Link
