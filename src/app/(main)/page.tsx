@@ -118,7 +118,7 @@ export default function HomePage() {
                 width={600}
                 height={400}
                 className="rounded-lg shadow-xl"
-                data-ai-hint="financial chart"
+                data-ai-hint="stock market"
               />
             </div>
           </div>
